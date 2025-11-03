@@ -1,0 +1,134 @@
+header {
+    color: rgb(255, 255, 255);
+}
+
+body {
+    font-family: "Lexend Deca", sans-serif;
+}
+
+.flex {
+    display: flex;
+}
+
+.between {
+    justify-content: space-between;
+}
+
+
+.body_index{
+    background-image: url(fondo_tots_1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.body_cartas{
+    background-image: url(fondo_cartas.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.menu {
+    display: flex;
+    gap: 40px;
+}
+.menu li{
+    list-style: none;
+}
+
+.menu a{
+    text-decoration: none;
+    color: black;
+    color: rgb(255, 255, 255);
+    font-family: "Lexend Deca", sans-serif;
+}
+
+.justifycontent {
+    justify-content: center;
+}
+
+.gap {
+    gap: 100px;
+}
+
+.img img {
+    width: 200px;
+    height: auto;
+}
+
+.margintop {
+    margin-top: 20px;
+}
+
+.contenedor {
+    width: 100%;
+    max-width: 1440px;
+}
+
+
+
+.jugador {
+    flex-wrap: wrap;
+}
+
+
+.gap2 {
+    gap: 300px;
+}
+
+.quitarmargin {
+    margin: 0;
+}
+
+.flex {
+  display: flex;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+}
+
+.align {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+}
+
+.gap2 {
+  gap: 40px;
+}
+
+.img2 img{
+    width: 350px;
+    height: auto;
+}
+
+.bottom {
+    bottom: 0;
+    position: fixed;
+    align-items: center;
+}
+
+h3 {
+    color: rgb(255, 255, 255);
+}
+
+p {
+    color: rgb(255, 255, 255);
+}
+
+h2 {
+    color: rgb(255, 255, 255);
+}
+
+ul {
+    color: rgb(255, 255, 255);
+}
+
+.animacion img {
+  transition: transform 0.3s ease; /*Añade los segundos que tardara en hacer la animación, con esto se puede conseguir un suavizado de la animación*/
+}
+
+.animacion:hover img {
+  transform: scale(1.1); /*Configura lo que agranda la imagen cuando pones el cursor encima*/
+}
